@@ -14,14 +14,9 @@ Multi-Cloud KB keeps those findings in one place, with their evidence attached.
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A["Work sessions<br/>Claude Code · Copilot · other LLMs<br/>analysis files"] -->|kb-capture| B["inbox/<br/>raw notes"]
-    B -->|kb-compile<br/>human review| C["Multi-Cloud KB<br/>csp · services · operations<br/>experiences · decisions<br/>insights · spider"]
-    B -.->|source-code fixes| D["backlog/<br/>tracked until fixed<br/>in the source repo"]
-    C -->|kb-ask| E["Design · development<br/>consulting"]
-    C -.->|kb-lint| C
-```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/multicloud-base/.github/main/profile/multicloud_base_overview.svg" alt="Multi-Cloud KB structure and flow: capture into inbox, compile into KB pages and backlog, use with kb-ask" width="640">
+</p>
 
 | Stage | What happens |
 |---|---|
