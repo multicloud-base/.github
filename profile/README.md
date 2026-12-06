@@ -14,16 +14,18 @@ Multi-Cloud KB keeps those findings in one place, with their evidence attached.
 
 ## How it works
 
+Knowledge moves from everyday work into the KB in four steps. The figure shows the flow; the table explains each step.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/multicloud-base/.github/main/profile/multicloud_base_overview.svg" alt="Multi-Cloud KB structure and flow: capture into inbox, compile into KB pages and backlog, use with kb-ask" width="640">
 </p>
 
 | Stage | What happens |
 |---|---|
-| Capture | `/kb-capture` distills reusable knowledge from an LLM session, a file, or past session logs into short notes. Conclusions and how they were verified, never whole conversations. |
-| Compile | `/kb-compile` merges notes into topic pages. Duplicates are merged, conflicts are recorded side by side instead of overwritten, and bugs that need a code change go to a separate backlog. |
-| Use | `/kb-ask` answers from the KB with page links, evidence level, and check date, and says "not in KB" instead of guessing. |
-| Check | `/kb-lint` flags stale pages, broken links, unresolved conflicts, and documentation drift. |
+| Capture | `/kb-capture` and `/kb-capture-sessions` distill reusable knowledge from an LLM session, an analysis file, or past session logs into short notes in `inbox/`. Other chat tools save notes by hand with the same template. Notes keep conclusions and how they were verified, never whole conversations. |
+| Compile | `/kb-compile`, run about once a week, merges notes into the KB pages. Duplicates are merged, and conflicts are recorded side by side instead of overwritten. Bugs that need a code change go to `backlog/` and are tracked there until they are fixed through an issue or PR in the source repository. |
+| Use | `/kb-ask` answers from the KB with page links, evidence level, and check date, and says "not in KB" instead of guessing. Design and development LLMs and consulting work read the same pages. |
+| Check | `/kb-lint` (not in the figure) flags stale pages, broken links, unresolved conflicts, and documentation drift. |
 
 ## Every claim carries its evidence
 
